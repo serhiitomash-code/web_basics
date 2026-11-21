@@ -1,0 +1,79 @@
+/* 1. Заглавні літери для h1 */
+.main-title {
+  text-transform: uppercase;
+}
+
+/* 2. Червоний колір для списку цілей */
+.goals-list {
+  color: #ff0000;
+}
+
+/* 3. Курсив для пунктів цілей */
+.list__item {
+  font-style: italic;
+}
+
+/* 4. Червона рамка для всіх списків */
+ol {
+  border: 1px solid red;
+}
+
+/* 5. Зелений колір для h1 */
+#page-title {
+  color: green;
+}
+
+/* 6. Зелений колір та курсив для посилань на PDF */
+a[href$=".pdf"] {
+  color: green;
+  font-style: italic;
+}
+
+/* 7. Колір violet та без підкреслення для всіх посилань */
+a {
+  color: violet;
+  text-decoration: none;
+}
+
+/* 8. Заглавні літери для списків */
+ul ul {
+  text-transform: uppercase;
+}
+
+/* 9. Стилі для посилань всередині абзаців */
+p a {
+  color: magenta;
+  background-color: mistyrose;
+}
+
+/* 10. Жирний шрифт для класу bold */
+.bold {
+  font-weight: bold;
+}
+
+/* 11. Заглавні літери для li з класом bold */
+li.bold {
+  text-transform: uppercase;
+}
+
+/* 12. Вирівнювання по правому краю, синя рамка, шрифт 20px */
+.right-box {
+  text-align: right;
+  border: 1px solid blue;
+  font-size: 20px;
+}
+
+/* 13. Червоний колір для h1 */
+h1#page-title {
+  color: red;
+}
+
+/* 14. box-sizing: border-box для всіх елементів */
+* {
+  box-sizing: border-box;
+}
+
+/* 15. Жовтий фон по довжині тексту цілей */
+.list__item span {
+  background-color: yellow;
+}
