@@ -1,0 +1,93 @@
+/* 1. Базовий шрифт */
+body {
+  font-family: serif;
+  font-size: 14px;
+  line-height: 1.25;
+  color: #777;
+}
+
+/* 2. Стиль вкладених списків */
+ul ul {
+  font-style: italic;
+  font-weight: bold;
+}
+
+/* 3. Шрифт та регістр заголовків */
+h1, h2 {
+  font-family: 'Cormorant Infant', serif;
+  letter-spacing: 0.5px;
+  color: black;
+  text-transform: capitalize;
+}
+
+/* 4. Розмір заголовка h1 */
+h1 {
+  font-size: 32px;
+}
+
+/* 5. Розмір заголовка h2 */
+h2 {
+  font-size: 26px;
+}
+
+/* 6. Подвійний інтервал для другого абзацу */
+.double-line {
+  line-height: 2;
+}
+
+/* 7. Стилі блоку з поштою */
+.mail-box {
+  width: 150px;
+  background-color: #E3FFF6;
+  border: 5px solid #C2E4C2;
+  padding: 5px 20px;
+}
+
+/* 8. Фіксація ширини блоку (150px) */
+.mail-box {
+  box-sizing: border-box;
+}
+
+/* 9. Перенос довгого емейлу */
+.mail-box a {
+  overflow-wrap: break-word;
+  word-break: break-all;
+}
+
+/* 10. Емейл з нового рядка */
+.mail-box a {
+  display: block;
+}
+
+/* 11. Вирівнювання абзаців по ширині */
+p {
+  text-align: justify;
+}
+
+/* 12. Фон та відступи списку переваг */
+.our-adv {
+  background-image: url('https://picsum.photos/id/357/700/400?blur=5');
+  padding-top: 30px;
+  padding-bottom: 60px;
+  color: white;
+  font-size: 16px;
+}
+
+/* 13. Масштабування та центрування фону */
+.our-adv {
+  background-size: cover;
+  background-position: center;
+}
+
+/* 14. Зовнішні відступи для h2 */
+h2 {
+  margin-top: 60px;
+  margin-bottom: 0px;
+}
+
+/* Службові стилі */
+.ruler {
+  width: 150px;
+  background-color: lime;
+  text-align: center;
+}
