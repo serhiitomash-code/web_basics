@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SneakerSpa – чистка кросівок</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container">
+      <h2>👟 SneakerSpa</h2>
+      <nav>
+        <a href="#services">Послуги</a>
+        <a href="#order">Замовити</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Повернемо кросівкам вигляд нових за 24 години</h1>
+      <p>Професійна ручна чистка та захист від вологи.</p>
+      <a href="#order" class="btn">Залишити заявку</a>
+    </div>
+  </section>
+
+  <section id="services" class="services container">
+    <h2>Наші послуги</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>🧼 Базова чистка</h3>
+        <p>Чистка верху, підошви та шнурків.</p>
+        <p class="price">300 грн</p>
+        <button id="btnBasic" class="btn">Обрати</button>
+      </div>
+
+      <div class="card">
+        <h3>✨ Повне відновлення</h3>
+        <p>Чистка + відбілювання підошви.</p>
+        <p class="price">550 грн</p>
+        <button id="btnFull" class="btn">Обрати</button>
+      </div>
+
+      <div class="card">
+        <h3>🛡️ Замша та нубук</h3>
+        <p>Делікатний догляд та захист від дощу.</p>
+        <p class="price">450 грн</p>
+        <button id="btnSuede" class="btn">Обрати</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="order" class="order-section">
+    <div class="container">
+      <h2>Оформити замовлення</h2>
+      <form id="orderForm" class="order-form">
+        <input type="text" id="serviceInput" placeholder="Оберіть послугу вище або впишіть" required>
+        <input type="text" id="nameInput" placeholder="Ваше ім'я" required>
+        <input type="tel" id="phoneInput" placeholder="Ваш телефон" required>
+        <button type="submit" class="btn">Відправити</button>
+      </form>
+      <p id="message" class="success-text"></p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>Адреса: хххххххххххх | Щодня 10:00 – 20:00</p>
+    <p>&copy; 2026 SneakerSpa</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
